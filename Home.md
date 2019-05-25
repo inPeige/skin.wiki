@@ -15,3 +15,14 @@
 2.动态换肤
  通过运行时动态加载皮肤包
 ```
+### 二、如何使用
+```
+//初始化
+public class BaseApp extends Application {
+    @Override
+    public void onCreate() {
+        super.onCreate();
+        SkinManager.init(this);
+    }
+}
+```
