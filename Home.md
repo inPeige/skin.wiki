@@ -17,7 +17,7 @@
 ```
 ### 二、如何使用
 ```
-//初始化
+//init
 public class BaseApp extends Application {
     @Override
     public void onCreate() {
@@ -25,4 +25,16 @@ public class BaseApp extends Application {
         SkinManager.init(this);
     }
 }
+```
+```
+//loadSkin
+public void apply(View view) {
+  SkinManager.getInstance().loadSkin("/sdcard/skin.apk");
+}
+//restore
+public void restore(View view) {
+   SkinManager.getInstance().loadSkin("");
+}
+
+
 ```
